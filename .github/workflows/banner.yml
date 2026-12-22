@@ -1,0 +1,53 @@
+name: Profile banner
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/banner.yml
+      - scripts/banner.mjs
+      - assets/sunset*.svg
+  schedule:
+    - cron: '0 6,12,17,19 * * *'
+      timezone: Asia/Bangkok
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-banner
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Render both sizes for the current time in Bangkok
+        run: node scripts/banner.mjs "$RUNNER_TEMP/banners"
+
+      - name: Publish the images on their own branch
+        shell: bash
+        run: |
+          branch=profile-banner
+          existing=$(git ls-remote --heads origin "refs/heads/$branch")
+          if [[ -n "$existing" ]]; then
+            git fetch --depth=1 origin "refs/heads/$branch"
+            git switch -c "$branch" FETCH_HEAD
+          else
+            git switch --orphan "$branch"
+          fi
+
+          cp "$RUNNER_TEMP"/banners/banner*.svg .
+          git add -- banner.svg banner-mobile.svg
+          if git diff --cached --quiet; then
+            echo "The current scene is already published."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update Bangkok skyline"
+          git push origin "HEAD:refs/heads/$branch"
