@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="32" height="32" shape-rendering="crispEdges" role="img">
+<title>Toolbox</title>
+<path fill="#201b42" fill-rule="evenodd" d="M5 1h6v1h1v3h3v1h1v8h-1v1H1v-1H0V6h1V5h3V2h1zM6 3v2h4V3z"/>
+<path fill="#c5bdff" d="M5 2h6v1H5zM5 3h1v2H5zM10 3h1v2h-1z"/>
+<path fill="#ffc07d" d="M1 6h14v3H1z"/>
+<path fill="#fff0bd" d="M1 6h12v1H1z"/>
+<path fill="#fa896e" d="M1 10h14v4H1z"/>
+<path fill="#ca5863" d="M14 7h1v2h-1zM13 10h2v4H1v-1h12z"/>
+<path fill="#201b42" d="M6 8h4v4H6zM2 10h1v3H2zM12 10h1v3h-1z"/>
+<path fill="#ffeaad" d="M7 9h2v2H7z"/>
+</svg>

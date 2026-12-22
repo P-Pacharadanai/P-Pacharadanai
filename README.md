@@ -1,25 +1,35 @@
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/sunset-mobile.svg">
+  <img src="./assets/sunset.svg" width="100%" alt="Pacharadanai Pinake — Full-Stack Developer">
+</picture>
 
-Hi 👋 My name is Pacharadanai Pinake
-====================================
+Hi, I’m Pacharadanai, a **mid-level full-stack developer**. I started out as a civil engineer, then learned to code and moved into web development.
 
-Full-Stack Web Developer
---------------------------
+I build web apps, from the pages people see in their browser to the code that handles their requests on the server.
 
-I'm a Junior Full-Stack Web Developer.
+Lately, I’ve been learning about computer vision by training models to recognize what’s in an image.
 
-* 🌍  I'm based in Mahasarakham, Thailand
-* 🧠  I'm learning frontend and backend development
-
-<p align="left"> <a href="mailto:pacharadanaipinake@gmail.com" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" /> <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" /> <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/pacharadanai-pinake" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" /> <source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" /> <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="32" /> </picture> </a></p>
-
-### Skills
-
-<p align="left">
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
+<p>
+  <a href="mailto:pacharadanaipinake@gmail.com"><img src="./assets/email.svg" height="32" alt="Email me"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/pacharadanai-pinake"><img src="./assets/linkedin.svg" height="32" alt="LinkedIn"></a>&nbsp;
+  <a href="https://github.com/P-Pacharadanai?tab=repositories"><img src="./assets/repos.svg" height="32" alt="Browse my repositories"></a>
 </p>
 
-### <b>My GitHub Stats</b>
+### <img src="./assets/chat.svg" width="24" align="middle" alt=""> Payment verification on LINE
 
-<a href="https://github.com/P-Pacharadanai" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Pacharadanai&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+I help build a LINE bot that lets shops verify bank transfers directly in chat. I work on the backend that handles incoming messages and sends the results back to LINE. I also help develop and maintain our web app, from the user interface to the APIs behind it.
 
-<a href="http://www.github.com/P-Pacharadanai"><img src="https://github-readme-stats.vercel.app/api?username=P-Pacharadanai&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="GitHub stats" /></a>
+### <img src="./assets/vision.svg" width="24" align="middle" alt=""> Bank slip classifier
+
+I use OCR to read the text in images and look for phrases commonly found on bank transfer slips. I also train computer vision models to tell slips apart from other images by recognizing visual patterns. I test how accurately each model identifies slips and how quickly it processes an image.
+
+### <img src="./assets/latency.svg" width="24" align="middle" alt=""> Application monitoring
+
+I build dashboards that show how quickly our app responds and how long it takes to read or save data in the database. When someone reports that the app feels slow, I use the charts to narrow down the cause. I compare response times before and after we release a fix to see if the app is faster for users.
+
+### <img src="./assets/skills.svg" width="24" align="middle" alt=""> Skills
+
+<picture>
+  <source media="(max-width: 900px)" srcset="./assets/tech-stack-mobile.svg">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Languages — TypeScript, Python. Frontend — React, Tailwind CSS. Backend — NestJS, ElysiaJS, FastAPI, Sequelize. Databases — PostgreSQL, Redis. Machine Learning — PyTorch. Cloud — AWS. Monitoring — Grafana, Prometheus.">
+</picture>
